@@ -1,0 +1,80 @@
+/* Reset & base */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f0f4f8;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 30px 15px;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  color: #222;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.todo-app {
+  width: 640px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(100, 100, 100, 0.1);
+  padding: 30px 35px;
+  display: flex;
+  flex-direction: column;
+}
+
+.todo-app.dark {
+  background: #1e1e2f;
+  color: #eee;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #3f51b5;
+}
+
+.todo-app.dark header h1 {
+  color: #7986cb;
+}
+
+.mode-toggle {
+  background: none;
+  border: 2px solid #3f51b5;
+  color: #3f51b5;
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.mode-toggle:hover {
+  background-color: #3f51b5;
+  color: white;
+}
+
+.todo-app.dark .mode-toggle {
+  border-color: #7986cb;
+  color: #7986cb;
+}
+
+.todo-app.dark .mode-toggle:hover {
+  background-color: #7986cb;
+  color: #222;
+}
+
+/* Form */
+.todo-form {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
